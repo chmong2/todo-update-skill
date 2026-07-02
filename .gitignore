@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code
+.claude/settings.local.json
+.claude/memory/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
